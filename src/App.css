@@ -1,154 +1,141 @@
 * {
-
   box-sizing: border-box;
-
 }
-
 
 body {
-
   margin: 0;
-
   font-family: Arial, sans-serif;
-
   min-height: 100vh;
-
-  background: linear-gradient(
-    135deg,
-    #74ebd5,
-    #9face6
-  );
-
+  transition: all 0.4s ease;
 }
 
+/* Light Theme */
+body.light {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  color: black;
+}
+
+/* Dark Theme */
+body.dark {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  color: white;
+}
 
 .app {
-
   text-align: center;
-
   padding: 50px 20px;
-
 }
-
 
 .app h1 {
-
-  color: white;
-
   font-size: 40px;
-
+  margin-bottom: 20px;
 }
 
+/* Theme Button */
+.theme-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-bottom: 25px;
+  background: #222;
+  color: white;
+  font-size: 16px;
+}
+
+body.dark .theme-btn {
+  background: #facc15;
+  color: black;
+}
 
 .search-box {
-
-  margin-top: 30px;
-
+  margin-top: 20px;
 }
-
 
 input {
-
   padding: 12px 18px;
-
   width: 280px;
-
   border: none;
-
   border-radius: 25px;
-
   font-size: 16px;
-
+  outline: none;
 }
-
 
 button {
-
   padding: 12px 25px;
-
   margin-left: 10px;
-
   border: none;
-
   border-radius: 25px;
-
   background: #222;
-
   color: white;
-
   cursor: pointer;
-
+  transition: 0.3s;
 }
-
 
 button:hover {
-
   opacity: 0.8;
-
 }
 
+/* Dark Theme Input */
+body.dark input {
+  background: #374151;
+  color: white;
+}
 
+body.dark input::placeholder {
+  color: #d1d5db;
+}
+
+/* Dark Theme Buttons */
+body.dark button {
+  background: #2563eb;
+}
+
+/* Weather Card */
 .weather-card {
-
   background: white;
-
   width: 350px;
-
   margin: 40px auto;
-
   padding: 30px;
-
   border-radius: 20px;
-
-  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: all 0.4s ease;
 }
-
 
 .weather-card img {
-
   width: 120px;
-
 }
-
 
 .weather-card h1 {
-
   color: #333;
-
   font-size: 45px;
-
 }
-
 
 .weather-card p {
-
   font-size: 18px;
-
 }
 
+/* Dark Theme Card */
+body.dark .weather-card {
+  background: #1f2937;
+  color: white;
+}
 
-@media(max-width:600px) {
+body.dark .weather-card h1 {
+  color: white;
+}
 
-
+/* Responsive */
+@media (max-width: 600px) {
   input {
-
     width: 90%;
-
   }
-
 
   button {
-
     margin-top: 15px;
-
   }
-
 
   .weather-card {
-
     width: 90%;
-
   }
-
 }
