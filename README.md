@@ -4,19 +4,14 @@ A responsive weather application built using **React.js** that provides real-tim
 
 ## 🚀 Live Demo
 
-(Add your deployed Vercel/Netlify link here)
+https://weather-application-react-40dc9z415-lakshmisravanigs-projects.vercel.app
 
 ## 📸 Screenshot
 
-(Add your application screenshot here)
 
-Example:
 
-```
-![Weather Application Screenshot](screenshots/weather-app.png)
-```
 
----
+
 
 ## ✨ Features
 
