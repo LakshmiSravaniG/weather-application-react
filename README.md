@@ -1,50 +1,296 @@
-# Weather Application 🌤️
+# 🌤️ Weather Application
 
 A responsive weather application built using **React.js** that provides real-time weather information using the **OpenWeather API**. Users can search for any city and view current weather conditions, temperature, humidity, wind speed, and weather icons.
 
-## 🚀 Live Demo
+---
 
-https://weather-application-react-40dc9z415-lakshmisravanigs-projects.vercel.app
+# 🚀 Live Demo
 
-## 📸 Screenshot
-
-
-
-
-
-
-## ✨ Features
-
-- 🔍 Search weather by city name
-- 🌡️ Display real-time temperature in Celsius
-- 🌤️ Dynamic weather icons based on weather conditions
-- ☁️ Weather condition details
-- 💧 Humidity information
-- 🌬️ Wind speed details
-- 📍 Default weather loading on application start
-- ⏳ Loading state handling
-- ❌ Error handling for invalid cities
-- 📱 Fully responsive design for desktop and mobile devices
+🔗 https://weather-application-react-40dc9z415-lakshmisravanigs-projects.vercel.app
 
 ---
 
-## 🛠️ Technologies Used
+# 📌 Project Summary
 
-- **React.js** - Frontend library
-- **Vite** - Build tool and development environment
-- **JavaScript (ES6+)** - Programming language
-- **Axios** - API requests
-- **OpenWeather API** - Real-time weather data
-- **CSS3** - Styling and responsive design
+The **Weather Application** is a React-based web application that fetches real-time weather data from the OpenWeather API.
+
+The application allows users to search for any city and view:
+
+- Current temperature
+- Weather conditions
+- Humidity percentage
+- Wind speed
+- Dynamic weather icons
+
+The project is developed using a **component-based architecture** with separate reusable components and an API service layer for better code organization.
 
 ---
 
-## 📂 Project Structure
+# 1. Requirements
+
+## Functional Requirements
+
+- Search weather information by city name
+- Fetch real-time weather data
+- Display temperature in Celsius
+- Display weather conditions with icons
+- Display humidity information
+- Display wind speed details
+- Handle invalid city searches
+- Show loading status while fetching data
+- Support light and dark themes
+- Provide responsive design for desktop and mobile devices
+
+
+## Technical Requirements
+
+- Node.js and npm
+- React.js environment
+- OpenWeather API key
+- Modern web browser
+- Internet connection
+
+---
+
+# 2. Project Stack and Architecture
+
+## Technology Stack
+
+### Frontend
+
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+
+### Libraries and Tools
+
+- Axios
+- Vite
+- npm
+
+### API
+
+- OpenWeather API
+
+### Deployment
+
+- Vercel
+
+
+---
+
+# 🏗️ Application Architecture
+
+![Weather Application Architecture](screenshots/weather-architecture.png)
+
+
+## Architecture Flow
+
+```
+User
+ |
+ ↓
+React Application
+ |
+ ├── SearchBar Component
+ |
+ ├── WeatherCard Component
+ |
+ ↓
+App.jsx
+ |
+ ↓
+weatherService.js
+ |
+ ↓
+Axios HTTP Request
+ |
+ ↓
+OpenWeather API
+ |
+ ↓
+Weather JSON Response
+ |
+ ↓
+Weather Information Display
+```
+
+
+## Architecture Explanation
+
+1. User enters a city name using the SearchBar component.
+2. React captures user input using state management.
+3. App.jsx manages application state and data flow.
+4. weatherService.js handles API communication.
+5. Axios sends requests to OpenWeather API.
+6. OpenWeather API returns weather data in JSON format.
+7. WeatherCard displays weather information dynamically.
+
+---
+
+# 3. Project Modules
+
+## 1. Search Module
+
+### Component:
+`SearchBar.jsx`
+
+### Responsibilities:
+
+- Accept city input from the user
+- Handle search operation
+- Send city details to the application
+
+
+---
+
+## 2. Weather Display Module
+
+### Component:
+`WeatherCard.jsx`
+
+### Responsibilities:
+
+- Display temperature details
+- Show weather conditions
+- Display humidity information
+- Display wind speed
+- Render weather icons
+
+
+---
+
+## 3. API Service Module
+
+### File:
+`weatherService.js`
+
+### Responsibilities:
+
+- Connect with OpenWeather API
+- Send HTTP requests using Axios
+- Handle API response data
+
+
+---
+
+## 4. Application Module
+
+### File:
+`App.jsx`
+
+### Responsibilities:
+
+- Manage application state
+- Handle component communication
+- Control application flow
+
+---
+
+# 4. Functionality Explanation
+
+
+## 🔍 City Weather Search
+
+Users can enter any city name to get current weather information.
+
+Flow:
+
+1. User enters city name.
+2. React stores input using state.
+3. Axios sends API request.
+4. Weather data is received.
+5. Weather details are displayed.
+
+
+---
+
+## 🌡️ Real-Time Weather Information
+
+The application displays:
+
+- Temperature
+- Weather condition
+- Humidity
+- Wind speed
+
+
+---
+
+## 🌤️ Dynamic Weather Icons
+
+Weather icons change according to weather conditions received from the API.
+
+Examples:
+
+- Clear sky
+- Cloudy weather
+- Rain conditions
+
+
+---
+
+## ⏳ Loading and Error Handling
+
+The application handles:
+
+- Loading state during API requests
+- Invalid city names
+- API failures
+
+
+---
+
+## 🌙 Theme Support
+
+Users can switch between:
+
+- Light mode
+- Dark mode
+
+
+---
+
+## 📱 Responsive Design
+
+The application works on:
+
+- Desktop
+- Tablet
+- Mobile devices
+
+---
+
+# 5. Screenshots
+
+
+## ☀️ Light Mode
+
+![Light Mode](screenshots/light1.png)
+
+![Light Mode](screenshots/light2.png)
+
+
+## 🌙 Dark Mode
+
+![Dark Mode](screenshots/dark1.png)
+
+![Dark Mode](screenshots/dark2.png)
+
+---
+
+# 📂 Project Structure
 
 ```
 weather-application-react
 │
-├── public
+├── screenshots
+│   ├── light1.png
+│   ├── light2.png
+│   ├── dark1.png
+│   ├── dark2.png
+│   └── weather-architecture.png
 │
 ├── src
 │   │
@@ -58,109 +304,58 @@ weather-application-react
 │   └── main.jsx
 │
 ├── .env
-├── .gitignore
 ├── package.json
-├── package-lock.json
 ├── vite.config.js
 └── README.md
 ```
 
 ---
 
-## ⚙️ Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/LakshmiSravaniG/weather-application-react.git
-```
-
-### 2. Navigate into the project folder
-
-```bash
-cd weather-application-react
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Configure API Key
-
-Create a `.env` file in the project root:
-
-```env
-VITE_WEATHER_API_KEY=your_openweather_api_key
-```
-
-Replace `your_openweather_api_key` with your OpenWeather API key.
-
-### 5. Start the development server
-
-```bash
-npm run dev
-```
-
-Open the application:
-
-```
-http://localhost:5173/
-```
-
----
-
-## 🔄 Application Flow
-
-1. User enters a city name in the search box.
-2. React sends the request to the weather service.
-3. Axios fetches weather data from OpenWeather API.
-4. Weather information is displayed dynamically.
-5. Error messages are shown for invalid city names.
-
----
-
-## ⚛️ React Concepts Used
-
-- Functional Components
-- React Hooks
-  - `useState`
-  - `useEffect`
-- Props for component communication
-- Conditional Rendering
-- API Integration
-- Environment Variables
-
----
-
-## 🔐 Security
+# 🔐 Security
 
 - API keys are stored using environment variables.
-- `.env` file is excluded from GitHub using `.gitignore`.
+- `.env` file is excluded using `.gitignore`.
+- Sensitive information is not pushed to GitHub.
 
 ---
 
-## 🌟 Future Improvements
+# 🚀 Deployment
 
-- Add user's current location weather using Geolocation API
+The application is deployed using **Vercel**.
+
+Live URL:
+
+https://weather-application-react-40dc9z415-lakshmisravanigs-projects.vercel.app
+
+---
+
+# 6. Scope of Improvements
+
+Future improvements include:
+
+- Add current location weather using Geolocation API
 - Add 5-day weather forecast
-- Add weather-based background changes
-- Add dark/light theme
+- Add weather animations
 - Add search history
-- Add temperature unit conversion (°C / °F)
+- Add Celsius/Fahrenheit conversion
+- Add weather alerts
+- Add weather map integration
+- Improve UI animations
+
 
 ---
 
-## 👩‍💻 Author
+# 👩‍💻 Author
 
 **Lakshmi Sravani G**
 
 GitHub:
+
 https://github.com/LakshmiSravaniG
+
 
 ---
 
-## 📄 License
+# 📄 License
 
 This project is created for learning and portfolio purposes.
